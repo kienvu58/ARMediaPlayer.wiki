@@ -1,5 +1,9 @@
 Phần này liệt kê các công cụ cần cài đặt trước khi bắt đầu phát triển một ứng dụng thực tại trộn trên nền tảng Windows. 
 
+# ARToolKit SDK
+ARToolKit là bộ công cụ phát triển mã nguồn mở giúp xây dựng các ứng dụng thực tại trộn một cách dễ dàng. Download ARToolKit SDK tại <http://artoolkit.org/download-artoolkit-sdk>.
+Phiên bản sử dụng trong hướng dẫn này là ARToolKit v5.3.1 trên Windows (Visual Studio 2013). Sau khi tải xong, chạy file cài đặt với các thiết lập mặc định.  
+
 # Visual Studio
 Visual Studio là một IDE mạnh mẽ để phát triển các dự án C/C++. Do các thư viện cần sử dụng được build trên Visual Studio 2013 nên cài đặt Visual Studio Community 2013 để không mất công build lại. Download tại <https://go.microsoft.com/fwlink/?LinkId=517284>. 
 Chạy file cài đặt, sau khi đồng ý các chính sách của VS2013, bạn sẽ ở màn hình chọn các tính năng mở rộng, bỏ chọn tất cả và bấm install.  
@@ -32,7 +36,6 @@ SOIL là thư viện cho phép load các ảnh `jpg`, `png`.
 
 ## ARWrapper
 ARWrapper là một wrapper của ARToolKit cho ngôn ngữ C++.  
-ARToolKit là một thư viện mã nguồn mở viết chủ yếu bằng C để xây dựng các ứng dụng trên nền thực tại trộn. Trang chủ <http://artoolkit.org/>
 
 
 
