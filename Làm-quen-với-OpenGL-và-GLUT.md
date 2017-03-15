@@ -1,0 +1,4 @@
+OpenGL là thư viện đồ họa đa nền tảng. GLUT (OpenGL Utility Toolkit) là thư viện hỗ trợ OpenGL để tạo một ứng dụng hoàn chỉnh. Phần này hướng dẫn tạo một chương trình đồ họa đơn giản sử dụng OpenGL và GLUT. OpenGL được sử dụng ở đây là OpenGL Legacy để tương thích với ARToolKit. Những hướng dẫn cao cấp hơn về OpenGL Legacy có thể tìm thấy tại <http://nehe.gamedev.net/>.  
+
+# Tạo một cửa sổ với GLUT
+Trước tiên, tạo một project mới và thêm thư viện `OpenGL32.lib` và `glut32.lib` (xem lại [cách thêm thư viện](https://github.com/kienvu58/ARMediaPlayer/wiki/T%E1%BA%A1o-project-m%E1%BB%9Bi-v%E1%BB%9Bi-Visual-Studio)).
